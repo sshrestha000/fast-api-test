@@ -10,6 +10,7 @@ Built as part of a full stack learning project connecting Python backend to Reac
 - **JSON file storage** — lightweight data persistence
 
 ## Project Structure
+```
 api-test/
 ├── main.py              # App entry point, CORS, router registration
 ├── data/
@@ -19,7 +20,7 @@ api-test/
     │   └── price.py     # CRUD endpoints
     ├── schemas.py        # Pydantic models
     └── storage.py        # Load/save data
-
+```
 ## Run Locally
 ```bash
 pip install fastapi uvicorn
