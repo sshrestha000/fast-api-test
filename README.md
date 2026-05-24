@@ -11,14 +11,14 @@ Built as part of a full stack learning project connecting Python backend to Reac
 
 ## Project Structure
 api-test/
-├── main.py           # App entry point, CORS, router registration
+├── main.py              # App entry point, CORS, router registration
 ├── data/
-│   └── prices.json   # Data storage
+│   └── prices.json      # Data storage
 └── app/
-├── routes/
-│   └── price.py  # CRUD endpoints
-├── schemas.py     # Pydantic models
-└── storage.py     # Load/save data
+    ├── routes/
+    │   └── price.py     # CRUD endpoints
+    ├── schemas.py        # Pydantic models
+    └── storage.py        # Load/save data
 
 ## Run Locally
 ```bash
